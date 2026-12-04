@@ -1,0 +1,16 @@
+:root{--blush:#FBEFF1;--deep:#F6E0E6;--cream:#FFF9F4;--rose:#D98BA0;--mauve:#8E4A63;--ink:#4A2A36;--muted:#9C7884;--gold:#C59A5E;--hair:#EFD5DC}
+@media (prefers-color-scheme:dark){:root{--blush:#22131B;--deep:#2D1823;--cream:#311E28;--rose:#D98BA0;--mauve:#E9A6BB;--ink:#F7E7EC;--muted:#C9A6B2;--gold:#E3C08A;--hair:#4B3240}}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(var(--blush),var(--deep));background-attachment:fixed;color:var(--ink);font:17px/1.65 "New York",Georgia,"Times New Roman",serif;padding:0 16px}
+main{max-width:720px;margin:0 auto;padding:48px 0 64px}
+.script{font-family:"Great Vibes","Snell Roundhand",cursive;color:var(--mauve);font-size:56px;line-height:1.1;margin:0}
+h1{font-weight:500;font-size:30px;margin:4px 0 6px}
+h2{font-family:-apple-system,system-ui,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);margin:34px 0 8px}
+.card{background:var(--cream);border:1px solid var(--hair);border-radius:24px;padding:22px 24px;margin:18px 0;box-shadow:0 10px 30px rgba(142,74,99,.10)}
+.lead{font-style:italic;color:var(--muted)}
+.divider{text-align:center;color:var(--rose);letter-spacing:.6em;margin:28px 0}
+a{color:var(--mauve)}
+ul{padding-left:22px}
+footer{font-family:-apple-system,system-ui,sans-serif;font-size:13px;color:var(--muted);text-align:center;margin-top:40px}
+nav{font-family:-apple-system,system-ui,sans-serif;font-size:14px;text-align:center;margin-top:10px}
+nav a{margin:0 10px}
