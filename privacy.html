@@ -9,17 +9,17 @@
 <p class="lead">Effective December 10, 2026</p>
 
 <div class="card">
-<p><strong>In short:</strong> Beheld does not collect any of your data. Your reading, journal, prayers and highlights stay with you, syncing only through your own private iCloud. If you turn on Your Verse for Today, your health data is read on your iPhone, stays on it, and is never used for marketing. If you choose to connect WHOOP or Oura directly, their numbers come straight from them to your iPhone; our sign in helper only completes the login and stores nothing. Purchases are handled by Apple.</p>
+<p><strong>In short:</strong> Beheld does not collect any of your data. Your reading, journal, prayers and highlights stay with you, syncing only through your own private iCloud. If you turn on Your Verse for Today, your health data is read on your iPhone, stays on it, and is never used for marketing. Purchases are handled by Apple.</p>
 </div>
 
 <h2>What we collect</h2>
-<p>Nothing. We do not have user accounts, and the app contains no analytics, advertising or tracking software. We cannot see what you read, write or pray. The only server we run is a small sign in helper for the optional WHOOP and Oura connections, described below; it passes a login through and keeps nothing.</p>
+<p>Nothing. We do not have user accounts, and the app contains no analytics, advertising or tracking software. We cannot see what you read, write or pray. The app does not talk to any server of ours.</p>
 
 <h2>Your reading, journal and prayers</h2>
-<p>Your reading progress and settings are stored on your device. Your journal entries, prayer list, highlights, bookmarks, notes and collections (including the verses and notes you keep from a church service) are stored on your device and, if you are signed in to iCloud, synced through your own <strong>private iCloud database</strong> so they are there on a new iPhone. That data is held by Apple under your Apple Account and protected by Apple's iCloud security. We have no access to it. You can delete it at any time from the app or by removing the app's data in iCloud settings.</p>
+<p>Your reading progress and settings are stored on your device. Your journal entries, prayer list, highlights, bookmarks, notes and collections (including the verses and notes you keep from a church service, and the days you log at church) are stored on your device and, if you are signed in to iCloud, synced through your own <strong>private iCloud database</strong> so they are there on a new iPhone. That data is held by Apple under your Apple Account and protected by Apple's iCloud security. We have no access to it. You can delete it at any time from the app or by removing the app's data in iCloud settings.</p>
 
 <h2>Health data (Your Verse for Today)</h2>
-<p>Your Verse for Today is optional and off until you turn it on. If you allow it, Beheld reads the following from Apple Health on your iPhone: sleep, resting heart rate, heart rate variability, respiratory rate, steps and mindful minutes. Apps such as Oura, WHOOP, Garmin and Apple Watch write this data to Apple Health; Beheld reads it there.</p>
+<p>Your Verse for Today is optional and off until you turn it on. If you allow it, Beheld reads the following from Apple Health on your iPhone: sleep, resting heart rate, heart rate variability, respiratory rate, steps and mindful minutes. Apple Watch and apps such as Oura, WHOOP and Garmin write this data to Apple Health; Beheld reads it there, and only there. It shows what your watch or ring has written: not every maker writes every item (WHOOP, for example, does not write heart rate variability to Apple Health).</p>
 <ul>
 <li>It is used only to choose a verse that fits your day, compared with your own recent days.</li>
 <li>It is read and processed <strong>on your iPhone only</strong>. It stays on your phone, is never sent to us or anyone else, and is never stored in iCloud by Beheld.</li>
@@ -29,18 +29,9 @@
 </ul>
 <p>You can turn Your Verse for Today off in the app, and change or remove Beheld's access at any time in the Health app under Sharing, Apps.</p>
 
-<h2>WHOOP and Oura (optional direct connection)</h2>
-<p>WHOOP and Oura do not send everything to Apple Health. If you wear one, you can choose to connect it directly, in Your Body Today or in Beheld's Settings. This is optional, and Beheld works without it.</p>
-<ul>
-<li><strong>What is read.</strong> From WHOOP: your recovery score, heart rate variability, resting heart rate, and last night's sleep (time asleep, sleep performance and respiratory rate). From Oura: your Readiness score, sleep score, and last night's sleep (time asleep, average heart rate variability, lowest heart rate and breathing rate). Nothing else is requested.</li>
-<li><strong>How you sign in.</strong> You sign in on WHOOP's or Oura's own page. Beheld never sees your password.</li>
-<li><strong>Where the numbers go.</strong> Straight from WHOOP or Oura to your iPhone. They are used only to choose your verse and to show Your Body Today. They are never sent to us, never stored in iCloud by Beheld, never used for marketing or advertising, never sold or shared, and never given to any AI model.</li>
-<li><strong>The sign in keys.</strong> After you sign in, WHOOP or Oura issues keys (tokens) that let Beheld read your numbers. They are stored only in your iPhone's Keychain, on that device. We do not have them.</li>
-<li><strong>Our sign in helper.</strong> WHOOP and Oura only complete a login for an app that proves who it is, with a credential that cannot safely be kept inside an app. So a small server of ours (auth.tigergateventures.com, run on Cloudflare) does that one step: it receives the one time login code, and later the renewal key, adds Beheld's credential, passes them to WHOOP or Oura, and hands the keys they return straight back to your iPhone. It stores nothing, keeps no logs of these requests, and never receives your health data.</li>
-<li><strong>What is kept.</strong> Only the latest reading, for the day it was read, in a protected (encrypted) file on your iPhone. Each day it is replaced. The day's word (for example "Restored") is kept with your verse history on your device.</li>
-<li><strong>How to disconnect.</strong> In Beheld, open Settings, then WHOOP and Oura, and tap Disconnect. Beheld signs out at WHOOP or Oura (your permission is revoked there), and deletes the keys and everything it read from them from your iPhone. You can also remove Beheld in the WHOOP app or in your Oura account at any time. Deleting Beheld removes everything too. If you would like us to confirm we hold nothing of yours, write to the address below; we answer within 72 hours.</li>
-</ul>
-<p>Beheld is not affiliated with, sponsored by or endorsed by WHOOP or Oura. Their names belong to them.</p>
+<h2>Apple Watch, Oura and WHOOP</h2>
+<p>Beheld works with Apple Watch, Oura and WHOOP through Apple Health only. It has no connection to Oura's or WHOOP's services: no sign in, no account, and nothing read from them directly. An earlier test build could connect to WHOOP and Oura directly; that is gone, and updating removes the sign in keys and anything read from them from your iPhone.</p>
+<p>Beheld is not affiliated with, sponsored by or endorsed by Apple, Oura or WHOOP. Their names belong to them.</p>
 
 <h2>Dictation and your reading so far</h2>
 <p>If you choose to say which parts of the Bible you have already read, your words are turned into text by Apple's speech recognition. On iPhones that support it, this happens entirely on your device. On iPhones that do not, Apple's speech recognition service processes the audio, under Apple's privacy policy, and the listening screen tells you so. Beheld does not record, keep or receive your voice. Where Apple Intelligence is available, Apple's on-device model reads your words to find the books; otherwise Beheld reads them itself. The result is stored with your reading progress on your device.</p>
