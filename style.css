@@ -14,3 +14,4 @@ ul{padding-left:22px}
 footer{font-family:-apple-system,system-ui,sans-serif;font-size:13px;color:var(--muted);text-align:center;margin-top:40px}
 nav{font-family:-apple-system,system-ui,sans-serif;font-size:14px;text-align:center;margin-top:10px}
 nav a{margin:0 10px}
+.appicon{display:block;width:96px;height:96px;margin:0 0 14px;filter:drop-shadow(0 6px 14px rgba(120,30,70,.22))}
